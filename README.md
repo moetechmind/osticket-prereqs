@@ -206,7 +206,7 @@ Unzip: Extract the downloaded archive. </h3>
 	Enable: php_opcache.dll:
 </p>
 <p>
-	<img src="https://i.imgur.com/a/BUT43Ra" height="75%" width="100%"/>
+	
 </p>
 <br />
 <br />
